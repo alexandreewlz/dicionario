@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicionário Boladão</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <header class="topbar">
+            <div class="logo-area">
+                <i class="fa-solid fa-dragon logo-icon"></i>
+                <h1>DICIONáRIO BOLADÃO</h1>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="BUSCAR NO DICIONÁRIO">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            </div>
+        </header>
+
+        <main class="main-content">
+
+            <section class="left-column">
+                <div class="filters">
+                    <button class="filter-btn active">Ordem</button>
+                    <button class="filter-btn inactive">Pre-ordem</button>
+                    <button class="filter-btn inactive">Pós-ordem</button>
+                </div>
+
+                <div class="words-list">
+                    <div class="word-card">
+                        <div class="card-header">
+                            <div class="card-title">
+                                <i class="fa-solid fa-volume-high"></i> Lāre
+                            </div>
+                            <select class="badge-excluir">
+                                <option class="badge-excluir">EXCLUIR <i class="fa-solid fa-chevron-down"></i></option>
+                                <option class="badge-inserir">INSERIR <i class="fa-solid fa-chevron-down"></i></option>
+                            </select>
+                        </div>
+                        <div class="card-body">
+                            <div class="sub-word">
+                                <i class="fa-solid fa-volume-low"></i> EXEMPLO DE PALAVRA
+                            </div>
+                            <p class="description">
+                                Este é um texto de exemplo para substituir o conteúdo original. Ele simula a descrição
+                                longa de um termo no dicionário, mantendo o layout, o espaçamento e a tipografia que
+                                você desenhou no Figma.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="word-card">
+                        <div class="card-header">
+                            <div class="card-title">
+                                <i class="fa-solid fa-volume-high"></i> Lāre
+                            </div>
+                            <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                        </div>
+                        <div class="card-body">
+                            <div class="sub-word">
+                                <i class="fa-solid fa-volume-low"></i> EXEMPLO DE PALAVRA
+                            </div>
+                            <p class="description">
+                                Este é um texto de exemplo para substituir o conteúdo original. Ele simula a descrição
+                                longa de um termo no dicionário, mantendo o layout, o espaçamento e a tipografia que
+                                você desenhou no Figma.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="word-card">
+                        <div class="card-header">
+                            <div class="card-title">
+                                <i class="fa-solid fa-volume-high"></i> Lāre
+                            </div>
+                            <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                        </div>
+                        <div class="card-body">
+                            <div class="sub-word">
+                                <i class="fa-solid fa-volume-low"></i> EXEMPLO DE PALAVRA
+                            </div>
+                            <p class="description">
+                                Este é um texto de exemplo para substituir o conteúdo original. Ele simula a descrição
+                                longa de um termo no dicionário, mantendo o layout.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="right-column">
+                <div class="word-of-day-card">
+                    <h2>PALAVRA DO DIA</h2>
+                    <div class="daily-word">
+                        <i class="fa-solid fa-volume-high"></i> Dragon
+                    </div>
+                </div>
+            </aside>
+
+        </main>
+    </div>
+
+</body>
+
+</html>

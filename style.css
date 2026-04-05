@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1b1b1b; /* Fundo escuro externo */
+    display: flex;
+    justify-content: center;
+    background-color: #222222; /* Fundo interno */
+}
+
+/* CONTAINER PRINCIPAL */
+.app-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* HEADER */
+.topbar {
+    background-color: #cc4f4f; /* Vermelho do header */
+    padding: 25px 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #000;
+}
+
+.logo-icon {
+    font-size: 32px;
+}
+
+.logo-area h1 {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+}
+
+.search-bar {
+    background-color: #e0e0e0;
+    border-radius: 25px;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    width: 350px;
+}
+
+.search-bar input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    font-size: 12px;
+    font-weight: bold;
+    color: #555;
+}
+
+.search-icon {
+    color: #888;
+    cursor: pointer;
+}
+
+/* LAYOUT PRINCIPAL */
+.main-content {
+    display: flex;
+    padding: 40px 150px;
+    gap: 40px;
+}
+
+/* COLUNA ESQUERDA */
+.left-column {
+    flex: 2;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filter-btn {
+    padding: 8px 30px;
+    border-radius: 20px;
+    border: none;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-btn.active {
+    background-color: #cc4f4f;
+    color: #000;
+}
+
+.filter-btn.inactive {
+    background-color: #4a3434;
+    color: #000;
+}
+
+.words-list {
+    background-color: #2b2525;
+    padding: 25px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* CARDS DO DICIONÁRIO */
+.word-card {
+    background-color: #cc4f4f;
+    border-radius: 6px;
+    padding: 15px 20px;
+    color: #000;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.card-title {
+    font-size: 22px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.arrow-icon {
+    color: #fff;
+    cursor: pointer;
+}
+
+.badge-excluir, .badge-inserir {
+    background-color: #6a9c9c; /* Azul/Verde acinzentado do botão */
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.card-body {
+    padding-left: 32px; /* Alinha com o texto, ignorando o ícone */
+}
+
+.sub-word {
+    color: #fff;
+    font-size: 13px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+/* COLUNA DIREITA (SIDEBAR) */
+.right-column {
+    flex: 1;
+}
+
+.word-of-day-card {
+    background-color: #cc4f4f;
+    border-radius: 8px;
+    padding: 30px;
+    height: 350px;
+}
+
+.word-of-day-card h2 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.daily-word {
+    font-size: 24px;
+    font-weight: 800;
+    color: #000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
